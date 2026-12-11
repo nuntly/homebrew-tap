@@ -1,28 +1,28 @@
 class Nuntly < Formula
   desc "Command-line interface for Nuntly, the developer-first email platform"
   homepage "https://nuntly.com"
-  version "2.1.0"
+  version "2.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/nuntly/nuntly-cli/releases/download/v#{version}/nuntly-darwin-arm64"
-      sha256 "471fdd9af9db1a43660795aa428417660a7b24d9953b7170e42851c565423d8d"
+      sha256 "5f7cf1bc67a337316c1bf4d8e19d968a11396b330a19496a6fac88cee0f1082e"
     end
     on_intel do
       url "https://github.com/nuntly/nuntly-cli/releases/download/v#{version}/nuntly-darwin-x64"
-      sha256 "1a772e3dabab3a368ead541356385038f8982200a70f644397dfee22094984a1"
+      sha256 "a3466b505734bcacd4fe5ca47a445eb7367dd1e4930626e9ce3ca34533328528"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/nuntly/nuntly-cli/releases/download/v#{version}/nuntly-linux-arm64"
-      sha256 "6576ece33f060062ff25a38b5936fac3976edef8967c7ecc6f0ad1948b135df1"
+      sha256 "6dfba4c3f6f965236817996b93e152880c63db91254d024f9382b9599c737fa1"
     end
     on_intel do
       url "https://github.com/nuntly/nuntly-cli/releases/download/v#{version}/nuntly-linux-x64"
-      sha256 "afbcd291bffaae9e32079573faa41a522065d6ce393a0cd73f3d5cb76d48f710"
+      sha256 "b6ed5bb26eec3c82f5a9c12d81b7f4c7407cd36756afb67c3ea80e0a01bdc236"
     end
   end
 
